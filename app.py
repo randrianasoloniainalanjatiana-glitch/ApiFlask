@@ -4,10 +4,16 @@ app = Flask(__name__)
 CORS(app)
 @app.route('/')
 def home():
-    data = {
+    data =[
+    {
         "message": "Hello, World!",
         "status": "success"
-    }
+    },
+    {
+        "message": "Bonjour tout le monde!",
+        "status": "success"
+    },
+    ]
     return jsonify(data)
     
 
